@@ -2,21 +2,6 @@
 
 A SQL and POWER BI project that examine New York City Traffic Accidents data, aiming to identify key patterns, contributing factors, and potential areas for improvement in New York City.
 
-## Table of Content
-
-- [Project Overview](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#project-overview)
-- [Project Scope](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#project-scope)
-- [Business Objective](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#business-objective)
-- [Document Purpose](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#document-purpose)
-- [Use Case](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#use-case)
-- [Skills Demostrated](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#skills-demostrated)
-- [Data Source](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#data-source)
-- [Data Cleaning and Processing](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#data-cleaning-and-processing)
-- [Data Analysis and Insight](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#data-analysis-and-insight)
-- [Data Visualization](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents#data-visualization)
-- [Recommendation](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#recommendation)
-- [Conclusion](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents?tab=readme-ov-file#conclusion)
-
 ## Project Overview
 
 Addressing the prominent issue of traffic accidents in New York City necessitates a comprehensive analysis of the underlying patterns and contributing factors associated with these incidents. This project is essential for the development and implementation of effective preventive measures aimed at enhancing overall safety within the city. 
