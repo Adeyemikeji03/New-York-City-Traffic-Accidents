@@ -86,7 +86,7 @@ A primary key ensures that each record in the table is uniquely identified. This
 
 After the execution of data cleaning and processing, the dataset for this analysis is now well-structured, consistent, and free from significant issues that could hinder analysis or interpretation. The data adheres to standardized formats and consistent naming conventions. All necessary data fields are present and well populated, the data values are accurate, data types are appropriately assigned to each column, and there are no duplicate records. 
 
-For the complete data cleaning processes, Click [Here](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents/blob/main/Data_cleaning.pdf)
+For the complete data cleaning processes, Click [Here](https://github.com/Adeyemikeji03/New-York-City-Traffic-Accidents/blob/main/NYC%20Data%20Cleaning.pdf)
 
 ## Data Analysis and Insight
 
@@ -280,7 +280,7 @@ From the above analysis;
 
 This data visualization was created using Power BI, each visual created displays information for each question in the business objective.
 
-![](https://github.com/OchukoEjemudaro/New-York-City-Traffic-Accidents/blob/main/Dashboard.png)
+![](https://github.com/Adeyemikeji03/New-York-City-Traffic-Accidents/blob/main/Dashboard.png)
 
 You can also interact with the report [Here](https://app.powerbi.com/view?r=eyJrIjoiMDllNGM1YzEtODkxZS00NTUxLWIxMTAtNDJmM2ExNGRhZDYwIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9)
 
@@ -304,7 +304,7 @@ Thank You For Reading
 
 I’m interested in a Data Analyst role in an organization where I can showcase my skills, take more responsibilities, continue to learn, an organization that I can grow with, where my work will be highly beneficial to the organization.
 
-You can reach me on ochukoejemudaro@gmail.com or [Twitter](https://twitter.com/iamochuks/) or [LinkedIn](https://www.linkedin.com/in/ochukoejemudaro01)
+You can reach me on adeyemikeji03@gmail.com
 
 THANK YOU
 
